@@ -1,0 +1,20 @@
+pandas~=2.2.3
+matplotlib~=3.10.1
+seaborn~=0.13.2
+scikit-learn ~=1.6.1
+gensim ~= 4.3.3
+nltk ~=3.9.1
+torch ~=2.2.2
+torchtext ~=0.17.2
+torchvision ~=0.17.2
+wordcloud ~=1.9.4
+accelerate ~=1.5.2
+transformers ~=4.50.2
+prettytable ~=3.16.0
+gensim ~=4.3.3
+timm ~=1.0.15
+tokenizers ~=0.21.1
+evaluate ~=0.4.3
+datasets ~=3.5.0
+spacy
+cupy-cuda12x
