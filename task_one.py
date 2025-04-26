@@ -12,11 +12,19 @@ data_files = {
     "train": "./data/train-v2.0.json",
     "validation": "./data/dev-v2.0.json"
 }
+device = ""
+if torch.cuda.is_available():
+    device = torch.device("cuda")
+elif torch.backends.mps.is_available():
+    device = torch.device("mps")
+else:
+    device = torch.device("cpu")
+
 train = pd.read_json(data_files["train"])
 validation = pd.read_json(data_files["validation"])
 modelName = "bert-base-uncased"
 tokenizer = BertTokenizerFast.from_pretrained(modelName, do_lower_case=True)
-model = BertForQuestionAnswering.from_pretrained(modelName).to(device="mps")
+model = BertForQuestionAnswering.from_pretrained(modelName).to(device)
 
 def load_squad_json(path, is_v2=False):
     with open(path, "r") as f:

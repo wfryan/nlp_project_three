@@ -18,3 +18,4 @@ evaluate ~=0.4.3
 datasets ~=3.5.0
 spacy
 cupy-cuda12x
+langchain
